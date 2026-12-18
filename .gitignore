@@ -4,6 +4,22 @@
 /artifacts/
 *.joblib
 *.part
+/catboost_info/
+
+# LaTeX build output (report sources, tables and figures are kept in Git)
+/report_additions/*.aux
+/report_additions/*.bbl
+/report_additions/*.blg
+/report_additions/*.fdb_latexmk
+/report_additions/*.fls
+/report_additions/*.lof
+/report_additions/*.lot
+/report_additions/*.out
+/report_additions/*.synctex
+/report_additions/*.synctex.gz
+/report_additions/*.toc
+/report_additions/*.xdv
+/report_additions/preview.pdf
 
 # Python environments, bytecode and build output
 .venv/
@@ -36,6 +52,7 @@ htmlcov/
 .idea/
 .DS_Store
 Thumbs.db
+*.swp
+*.swo
 *.log
-
-tests
+report_additions

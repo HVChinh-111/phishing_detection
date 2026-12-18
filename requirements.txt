@@ -6,3 +6,7 @@ openpyxl>=3.1,<4
 tldextract>=5.1,<6
 streamlit>=1.38,<2
 matplotlib>=3.8,<4
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+optuna==5.1.0
