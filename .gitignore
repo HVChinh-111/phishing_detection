@@ -1,0 +1,41 @@
+# Local datasets and generated training results
+/data/*
+!/data/README.md
+/artifacts/
+*.joblib
+*.part
+
+# Python environments, bytecode and build output
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tests, notebooks and analysis tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Editor, OS and tool state
+/.github/modernize/.runtime/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+tests
